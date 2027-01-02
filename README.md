@@ -6,6 +6,8 @@ Check public HTML delivery, security header signals, search metadata and basic a
 
 ## Get started
 
+[LOTHSCAN — සිංහලෙන් වැඩ අරඹමු (Quickstart)](docs/quickstart.si.md)
+
 Requires Python 3.10+. Open a terminal in the checkout root: the directory
 containing `pyproject.toml`, `README.md`, and the `lothscan` directory. The
 demo needs no installation or network connection and uses invented HTML and
