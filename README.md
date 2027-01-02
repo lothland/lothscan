@@ -60,7 +60,7 @@ install .` then use `lothscan`.
 | SEO | Title, meta description, canonical declaration, generic noindex directives |
 | Accessibility | Document language, H1 count, alt attributes, viewport |
 
-Output: terminal text, JSON (schema 1), or a portable HTML report. Use `--fail-on-review` in CI if your own policy requires it. Exit codes: 0 successful report, 1 request/report failure, 2 review observations when explicitly requested.
+Output: terminal text, JSON (schema 1), or a portable HTML report. [docs/json-report.md](docs/json-report.md) explains the JSON fields, check states and exit codes. Use `--fail-on-review` in CI if your own policy requires it. Exit codes: 0 successful report, 1 request/report failure, 2 review observations when explicitly requested.
 
 ## Design and boundaries
 
